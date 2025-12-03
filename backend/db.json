@@ -1,0 +1,14 @@
+{
+  "employees": [
+    {
+      "id": "1",
+      "username": "JohnDoe12",
+      "email": "JohnDoe123@gmail.com",
+      "password": 1234,
+      "empId": "111",
+      "designation": "ge",
+      "age": "22",
+      "dateOfJoining": "2025-12-31"
+    }
+  ]
+}
